@@ -1,0 +1,17 @@
+# This is the configuration file for Netlify.
+# It tells Netlify how to build and deploy your site.
+
+[build]
+  # This command builds the React app for production.
+  command = "npm run build"
+  
+  # The directory that contains the built React app.
+  publish = "build"
+  
+  # The directory where Netlify will find the serverless functions.
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
